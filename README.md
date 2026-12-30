@@ -20,4 +20,4 @@ An interactive sales dashboard covering 18,400 simulated orders. Paid social acc
 - **SOCAR Downstream** · System Administrator Intern · Feb–May 2026. Used PRTG for network monitoring and worked with Windows Server, Active Directory and Acronis.
 - **Alas Academy** · Mentor · Jun–Oct 2025. Explained technical concepts and helped students solve programming exercises.
 
-Both projects use synthetic data and AI-assisted code. No employer or customer records are included.
+Both projects use synthetic data. No employer or customer records are included.
