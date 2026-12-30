@@ -1,0 +1,19 @@
+Order Count = COUNTROWS(Orders)
+
+Net Sales = SUM(Orders[NetSales])
+
+Contribution AZN = [Net Sales] - SUM(Orders[COGS]) - SUM(Orders[Expenses])
+
+Margin % = DIVIDE([Contribution AZN], [Net Sales])
+
+Returns % = AVERAGE(Orders[Returned])
+
+Average Discount % = DIVIDE(AVERAGE(Orders[DiscountPct]), 100)
+
+Sales PY = VAR Y = SELECTEDVALUE(Orders[Year]) RETURN IF(NOT ISBLANK(Y), CALCULATE([Net Sales], Orders[Year] = Y - 1))
+
+Sales YoY % = DIVIDE([Net Sales] - [Sales PY], [Sales PY])
+
+Contribution PY = VAR Y = SELECTEDVALUE(Orders[Year]) RETURN IF(NOT ISBLANK(Y), CALCULATE([Contribution AZN], Orders[Year] = Y - 1))
+
+Contribution Change = IF(NOT ISBLANK([Contribution PY]), [Contribution AZN] - [Contribution PY])
